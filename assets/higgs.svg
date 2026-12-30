@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="340" viewBox="0 0 465 340" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>@media(max-width:425px){g[stroke] path{stroke-width:2.22}}</style>
+<path d="M26 166 Q100 168 144 166" stroke="#102f60" stroke-width="2.5" stroke-dasharray="11 8 10 8 12 7"/>
+<g transform="translate(57 119) rotate(-4) scale(1.18)" stroke="#174694"><path stroke-width="1.84" transform="translate(0 0.54) rotate(0.75 7 15)" d="M7 3 Q3 19 2 27 M23 1 Q20 13 17 27 M1 16 L23 13"/></g>
+<g transform="translate(144 166) rotate(-32.01)"><path d="M0 0 Q6.86 -13.89 13.72 0 Q20.58 12.53 27.44 0 Q34.31 -12.33 41.17 0 Q48.03 13.53 54.89 0 Q61.75 -12.96 68.61 0 Q75.47 13.71 82.33 0 Q89.19 -12.9 96.06 0 Q102.92 12.74 109.78 0 Q116.64 -13.21 123.5 0 Q130.36 14.18 137.22 0 Q144.08 -13.9 150.94 0" stroke="#174694" stroke-width="2.55" /></g>
+<g transform="translate(144 166) rotate(32.01)"><path d="M0 0 Q6.86 -12.48 13.72 0 Q20.58 12.01 27.44 0 Q34.31 -13.29 41.17 0 Q48.03 13.74 54.89 0 Q61.75 -12.65 68.61 0 Q75.47 12.68 82.33 0 Q89.19 -12.54 96.06 0 Q102.92 14.18 109.78 0 Q116.64 -12.78 123.5 0 Q130.36 13.11 137.22 0 Q144.08 -14.03 150.94 0" stroke="#174694" stroke-width="2.55" /></g>
+<g transform="translate(167 71) rotate(-4.7) scale(1.03)" stroke="#174694"><path stroke-width="2.03" transform="translate(0 0) rotate(0.62 7 15)" d="M3 4 Q10 3 22 3 Q11 14 0 26 L19 25 M6 16 L16 15"/></g>
+<g transform="translate(155 221) rotate(2.4) scale(1.06)" stroke="#174694"><path stroke-width="2.05" transform="translate(0 0.5) rotate(1.27 7 15)" d="M3 4 Q10 3 22 3 Q11 14 0 26 L19 25 M6 16 L16 15"/></g>
+<g transform="translate(181 212) rotate(-1.7) scale(0.76)" stroke="#174694"><path stroke-width="2.05" transform="translate(0 -0.43) rotate(0.56 7 15)" d="M1 16 L21 13 M11 4 L10 24 M3 7 L18 22 M4 22 L19 7"/></g>
+<path d="M272 86 Q282.7 81.04 296.47 75.67 Q308 71.54 320.3 64.7 Q330.85 59.59 343.7 53.3 Q354.34 48.28 367.82 42.62 Q379.88 39.02 392 32" stroke="#102f60" stroke-width="2.57" />
+<g transform="translate(340.4 55.22) rotate(-24.23)"><path d="M-8 -5 7 0 -7 5 -4 0Z" stroke="#102f60" stroke-width="1.72" fill="#102f60"/></g>
+<g transform="translate(403 11) rotate(-1.7) scale(1.15)" stroke="#174694"><path stroke-width="1.87" transform="translate(0 -0.24) rotate(-0.73 7 15)" d="M2 21 C13 19 15 10 9 12 Q1 17 2 24 Q4 30 14 21"/></g>
+<g transform="translate(425 3) rotate(-2.8) scale(0.76)" stroke="#174694"><path stroke-width="2.06" transform="translate(0 -0.49) rotate(-0.37 7 15)" d="M1 17 Q11 16 17 16.5"/></g>
+<path d="M272 86 Q282.32 89.75 296.38 95.78 Q306.01 98.84 319.75 104.55 Q329.84 108.07 344.51 114.71 Q356.02 119.65 368.16 123.76 Q378.48 127.51 392 133" stroke="#102f60" stroke-width="2.57" />
+<g transform="translate(340.4 112.79) rotate(201.39)"><path d="M-8 -5 7 0 -7 5 -4 0Z" stroke="#102f60" stroke-width="1.72" fill="#102f60"/></g>
+<g transform="translate(403 112) rotate(-1.7) scale(1.15)" stroke="#174694"><path stroke-width="1.94" transform="translate(0 -0.42) rotate(-0.08 7 15)" d="M2 21 C13 19 15 10 9 12 Q1 17 2 24 Q4 30 14 21"/></g>
+<g transform="translate(425 104) rotate(-2.8) scale(0.76)" stroke="#174694"><path stroke-width="1.9" transform="translate(0 -0.12) rotate(-1.5 7 15)" d="M1 17 L17 16 M10 8 L8 25"/></g>
+<path d="M272 246 Q283.63 242.51 295.47 235.87 Q306.05 231.33 320.57 227.37 Q330.42 222.1 344.4 217.6 Q353.77 211.85 367.72 207.32 Q378.03 202.51 392 198" stroke="#102f60" stroke-width="2.57" />
+<g transform="translate(340.4 218.64) rotate(-21.8)"><path d="M-8 -5 7 0 -7 5 -4 0Z" stroke="#102f60" stroke-width="1.72" fill="#102f60"/></g>
+<g transform="translate(403 177) rotate(-1.7) scale(1.15)" stroke="#174694"><path stroke-width="1.97" transform="translate(0 0.07) rotate(1.17 7 15)" d="M4 12 Q1 29 -1 35 M3 18 C1 30 8 30 15 12 Q11 29 18 25"/></g>
+<g transform="translate(425 169) rotate(-2.8) scale(0.76)" stroke="#174694"><path stroke-width="1.91" transform="translate(0 -0.21) rotate(0.1 7 15)" d="M1 17 Q11 16 17 16.5"/></g>
+<path d="M272 246 Q282.35 250.5 296.07 257.07 Q307.65 262.8 320.54 268.54 Q330.76 272.91 343.97 278.97 Q354.9 284.05 367.42 289.42 Q379.08 295.23 392 301" stroke="#102f60" stroke-width="2.57" />
+<g transform="translate(340.4 277.35) rotate(204.62)"><path d="M-8 -5 7 0 -7 5 -4 0Z" stroke="#102f60" stroke-width="1.72" fill="#102f60"/></g>
+<g transform="translate(403 280) rotate(-1.7) scale(1.15)" stroke="#174694"><path stroke-width="2.05" transform="translate(0 -0.42) rotate(1.12 7 15)" d="M4 12 Q1 29 -1 35 M3 18 C1 30 8 30 15 12 Q11 29 18 25"/></g>
+<g transform="translate(425 272) rotate(-2.8) scale(0.76)" stroke="#174694"><path stroke-width="1.92" transform="translate(0 0.24) rotate(-1.36 7 15)" d="M1 17 L17 16 M10 8 L8 25"/></g>
+<circle cx="144" cy="166" r="5.6" fill="#ffc143" stroke="#102f60" stroke-width="2"/>
+<circle cx="272" cy="86" r="5.6" fill="#ffc143" stroke="#102f60" stroke-width="2"/>
+<circle cx="272" cy="246" r="5.6" fill="#ffc143" stroke="#102f60" stroke-width="2"/>
+</svg>
